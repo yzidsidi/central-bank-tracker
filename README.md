@@ -22,6 +22,7 @@ Each call is committed before the meeting, so the timestamp proves it came first
 | Meeting | My call | Market | Outcome | Note |
 |---|---|---|---|---|
 | ECB, 17 Dec 2026 | Hold 10% / +25 bp 90% / +50 bp 0% | ~7 / 93 / 0 | Pending | [notes/2026-12_ecb_note.md](notes/2026-12_ecb_note.md) |
+| BoE, 17 Dec 2026 | Hold 15% / +25 bp 85% / +50 bp 0% | ~10 / 90 / 0 | Pending | [notes/2026-12_boe_note.md](notes/2026-12_boe_note.md) |
 
 ## Roadmap
 
