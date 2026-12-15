@@ -24,6 +24,20 @@ Economists are split (a narrow Reuters-poll majority expected a hold), and the r
 ## What would change my mind
 A November CPI print well below expectations on 16 Dec, or a split vote signalling a pause.
 
+## Real-rate check (added 15 Dec, call unchanged)
+| | Policy rate | Inflation | Real rate |
+|---|---|---|---|
+| UK | 4.00% | 3.6% (Oct CPI) | +0.4% |
+| Euro area | 2.50% | 3.7% (Nov HICP flash) | -1.2% |
+
+UK policy is already slightly restrictive, while the euro area is still loose. That is why my BoE hike probability (85%) is lower than my ECB one (90%). Using firms' expected inflation (3.7%), the UK real rate is only about +0.3%, so the BoE still has a reason to hike.
+
+## Pending: UK November CPI (16 Dec, 07:00 London)
+- Actual: _pending_
+- Consensus: _pending_
+- Surprise (actual minus consensus): _pending_
+- Effect on my call: _pending_ (the call above stays as committed; any update goes here, dated)
+
 ## Result (fill in after the decision)
 - Outcome:
 - My Brier score:
